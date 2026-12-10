@@ -140,4 +140,4 @@ registry entry and no background service.
 
 ---
 
-*watermark-remover-helper · Updated 2026-12-09 · Shared under the MIT License*
+*watermark-remover-helper · Updated 2026-12-10 · Shared under the MIT License*
